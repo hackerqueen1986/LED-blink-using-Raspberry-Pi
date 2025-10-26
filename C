@@ -1,0 +1,41 @@
+import time
+import random
+from machine import Pin
+import array
+
+time.sleep(0.1) # Wait for USB to become ready
+
+print("Hello, Pi Pico!")
+
+from array import array
+
+matrix = [
+    array('b', [0, 0, 0, 0]),
+    array('b', [0, 0, 0, 1]),
+    array('b', [0, 0, 1, 0]),
+    array('b', [0, 0, 1, 1]),
+    array('b', [0, 1, 0, 0]),
+    array('b', [0, 1, 0, 1]),
+    array('b', [0, 1, 1, 0]),
+    array('b', [0, 1, 1, 1]),
+    array('b', [1, 0, 0, 0]),
+    array('b', [1, 0, 0, 1]),
+    array('b', [1, 0, 1, 0]),
+    array('b', [1, 0, 1, 1]),
+    array('b', [1, 1, 0, 0]),
+    array('b', [1, 1, 0, 1]),
+    array('b', [1, 1, 1, 0]),
+    array('b', [1, 1, 1, 1])
+  
+]
+
+print(matrix[2][2])  # → 4
+# for row in matrix:
+#   print(row)
+
+myLED15=Pin(15,Pin.OUT)
+myLED14=Pin(14,Pin.OUT)
+myLED13=Pin(13,Pin.OUT)
+myLED12=Pin(12,Pin.OUT)
+
+myLED15.value(1)
